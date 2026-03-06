@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Product Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🛒 Smart Product Recommendation</h1>
+
+    <!-- Search & Filter -->
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search product..." onkeyup="filterProducts()">
+
+        <select id="category" onchange="filterProducts()">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="books">Books</option>
+        </select>
+
+        <select id="sort" onchange="filterProducts()">
+            <option value="default">Sort By</option>
+            <option value="low">Price Low to High</option>
+            <option value="high">Price High to Low</option>
+        </select>
+    </div>
+
+    <!-- Product List -->
+    <div id="products" class="product-list"></div>
+
+    <!-- Recommendation -->
+    <h2>💡 Recommended for You</h2>
+    <div id="recommend" class="product-list"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
